@@ -74,8 +74,8 @@ export default function ResumeDownloadModal({ isOpen, onClose }: ResumeDownloadM
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm transition-opacity">
-      <div className="relative w-full max-w-md rounded-2xl border border-brand-border bg-brand-surface p-6 shadow-2xl space-y-5">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm transition-opacity">
+      <div className="relative w-full max-w-md rounded-xl border border-slate-200 border-t-4 border-t-[#EA580C] bg-white p-6 shadow-2xl space-y-5">
         {/* Close Button */}
         <button
           onClick={handleClose}
@@ -109,8 +109,8 @@ export default function ResumeDownloadModal({ isOpen, onClose }: ResumeDownloadM
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">
-            <div className="flex items-center gap-3 border-b border-brand-border/60 pb-3">
-              <div className="rounded-lg bg-brand-primary/10 p-2 text-brand-primary border border-brand-primary/20">
+            <div className="flex items-center gap-3 border-b border-brand-border pb-3">
+              <div className="rounded-lg bg-brand-blue/10 p-2 text-brand-navy border border-brand-blue/20">
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
@@ -121,7 +121,7 @@ export default function ResumeDownloadModal({ isOpen, onClose }: ResumeDownloadM
               </div>
             </div>
 
-            <div className="p-3 rounded-lg bg-brand-bg/80 border border-brand-border/60 text-xs text-brand-muted leading-relaxed">
+            <div className="p-3 rounded-lg bg-[#F8FAFC] border border-slate-200 text-xs text-brand-muted leading-relaxed">
               <p>
                 🔒 <strong className="text-brand-text">Note:</strong> The password to unlock the PDF will be delivered to this email address.
               </p>

@@ -77,7 +77,7 @@ export default function ContactForm() {
 
               <div className="space-y-4 text-xs text-brand-muted">
                 <div className="flex items-center gap-3">
-                  <div className="rounded-lg bg-brand-surface p-2 text-brand-primary border border-brand-border">
+                  <div className="rounded-lg bg-brand-blue/5 p-2 text-brand-blue-text border border-brand-blue/20">
                     <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path
                         strokeLinecap="round"
@@ -91,7 +91,7 @@ export default function ContactForm() {
                     <p className="font-semibold text-brand-text">Professional Email</p>
                     <a
                       href="mailto:aneesh.analyst@gmail.com"
-                      className="hover:text-brand-primary transition-colors"
+                      className="hover:text-brand-blue-text transition-colors"
                     >
                       aneesh.analyst@gmail.com
                     </a>
@@ -99,7 +99,7 @@ export default function ContactForm() {
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <div className="rounded-lg bg-brand-surface p-2 text-brand-primary border border-brand-border">
+                  <div className="rounded-lg bg-brand-blue/5 p-2 text-brand-blue-text border border-brand-blue/20">
                     <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path
                         strokeLinecap="round"

@@ -77,14 +77,14 @@ export default function Projects() {
             subtitle="Bridging core payment infrastructures with intelligent Agentic AI."
           />
 
-          <Card className="glow-primary border-brand-primary/20 bg-brand-surface/80 p-8">
+          <Card className="glow-primary border-t-4 border-t-brand-primary bg-brand-surface p-8">
             <div className="flex flex-col gap-6">
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div>
                   <h3 className="text-2xl font-bold text-brand-text">FinAgent AI</h3>
-                  <p className="text-xs font-mono text-brand-primary mt-0.5">Version v0.1.0 • Under Active Development</p>
+                  <p className="text-xs font-mono text-brand-blue-text mt-0.5">Version v0.1.0 • Under Active Development</p>
                 </div>
-                <Badge variant="primary" className="h-fit">Open Source Demonstration</Badge>
+                <Badge variant="blue" className="h-fit">Open Source Demonstration</Badge>
               </div>
 
               <p className="text-sm text-brand-muted leading-relaxed">
@@ -93,7 +93,7 @@ export default function Projects() {
 
               <div className="grid gap-6 md:grid-cols-3 border-t border-brand-border/60 pt-6">
                 <div>
-                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-primary mb-2">Planned Features</h4>
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-navy mb-2">Planned Features</h4>
                   <ul className="space-y-1.5 text-xs text-brand-muted">
                     <li>• ISO 8583 Message Parser</li>
                     <li>• AI-Based Authorization Copilot</li>
@@ -102,7 +102,7 @@ export default function Projects() {
                   </ul>
                 </div>
                 <div>
-                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-primary mb-2">Technology Stack</h4>
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-navy mb-2">Technology Stack</h4>
                   <ul className="space-y-1.5 text-xs text-brand-muted">
                     <li>• Python (FastAPI backend)</li>
                     <li>• OpenAI API / LangChain</li>
@@ -111,7 +111,7 @@ export default function Projects() {
                   </ul>
                 </div>
                 <div>
-                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-primary mb-2">Roadmap Milestones</h4>
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-brand-navy mb-2">Roadmap Milestones</h4>
                   <ul className="space-y-1.5 text-xs text-brand-muted">
                     <li>• Phase 1: Core Payment Switch</li>
                     <li>• Phase 2: Fraud Detection Models</li>
@@ -144,7 +144,7 @@ export default function Projects() {
               <Card key={idx} className="flex flex-col h-full hover:border-brand-primary/30 transition-glow">
                 <CardHeader className="pb-2">
                   <div className="flex items-center justify-between gap-2 mb-1">
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-brand-primary">{project.client}</span>
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-brand-blue-text">{project.client}</span>
                   </div>
                   <CardTitle className="text-base font-bold text-brand-text leading-snug">{project.title}</CardTitle>
                 </CardHeader>
@@ -155,7 +155,7 @@ export default function Projects() {
                   <div className="space-y-1 pl-2 border-l border-brand-border/60 text-[11px] text-brand-muted">
                     {project.outcomes.map((outcome, oIdx) => (
                       <div key={oIdx} className="flex items-center gap-1.5">
-                        <span className="h-1 w-1 rounded-full bg-brand-primary/60" />
+                        <span className="h-1 w-1 rounded-full bg-brand-blue/70" />
                         <span>{outcome}</span>
                       </div>
                     ))}

@@ -71,7 +71,7 @@ export default function ResumeClientContent() {
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between border-b border-brand-border/60 pb-8">
           <div>
             <h1 className="text-3xl font-extrabold text-brand-text sm:text-4xl">Aneesh K</h1>
-            <p className="text-sm text-brand-primary mt-1 font-medium">
+            <p className="text-sm text-black mt-1 font-semibold">
               Authorization/Payment Expert | Agentic AI Specialist | Modernisation Consultant
             </p>
             <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-brand-muted mt-2">
@@ -97,7 +97,7 @@ export default function ResumeClientContent() {
               {/* Job 1 */}
               <div className="border-l border-brand-border/80 pl-4 space-y-2">
                 <div className="flex flex-wrap justify-between text-xs text-brand-muted">
-                  <span className="font-semibold text-brand-primary">March 2024 – Present</span>
+                  <span className="font-semibold text-brand-blue-text">March 2024 – Present</span>
                   <span>Bangalore, India</span>
                 </div>
                 <h3 className="text-base font-bold text-brand-text">Leading Global IT Consulting Firm</h3>
@@ -114,7 +114,7 @@ export default function ResumeClientContent() {
               {/* Job 2 */}
               <div className="border-l border-brand-border/80 pl-4 space-y-2">
                 <div className="flex flex-wrap justify-between text-xs text-brand-muted">
-                  <span className="font-semibold text-brand-primary">January 2021 – March 2024</span>
+                  <span className="font-semibold text-brand-blue-text">January 2021 – March 2024</span>
                   <span>Chennai, India</span>
                 </div>
                 <h3 className="text-base font-bold text-brand-text">Global IT Services Enterprise</h3>
@@ -131,7 +131,7 @@ export default function ResumeClientContent() {
               {/* Job 3 */}
               <div className="border-l border-brand-border/80 pl-4 space-y-2">
                 <div className="flex flex-wrap justify-between text-xs text-brand-muted">
-                  <span className="font-semibold text-brand-primary">March 2016 – March 2021</span>
+                  <span className="font-semibold text-brand-blue-text">March 2016 – March 2021</span>
                   <span>Chennai, India</span>
                 </div>
                 <h3 className="text-base font-bold text-brand-text">Global IT Services Enterprise</h3>
@@ -149,7 +149,7 @@ export default function ResumeClientContent() {
               {/* Job 4 */}
               <div className="border-l border-brand-border/80 pl-4 space-y-2">
                 <div className="flex flex-wrap justify-between text-xs text-brand-muted">
-                  <span className="font-semibold text-brand-primary">September 2015 – March 2016</span>
+                  <span className="font-semibold text-brand-blue-text">September 2015 – March 2016</span>
                   <span>Chennai, India</span>
                 </div>
                 <h3 className="text-base font-bold text-brand-text">Global IT Services Enterprise</h3>
@@ -169,7 +169,7 @@ export default function ResumeClientContent() {
           <div className="lg:col-span-4 space-y-8">
             {/* Skills */}
             <div>
-              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-primary mb-4">Skills Matrix</h3>
+              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-navy mb-4">Skills Matrix</h3>
               <div className="space-y-4">
                 {skillset.map((skill, idx) => (
                   <Card key={idx} hoverable={false} className="p-4 border-brand-border/60">
@@ -188,12 +188,12 @@ export default function ResumeClientContent() {
 
             {/* Certifications */}
             <div>
-              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-primary mb-4">Certifications</h3>
+              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-navy mb-4">Certifications</h3>
               <Card hoverable={false} className="p-4 border-brand-border/60">
                 <ul className="space-y-2.5 text-xs text-brand-muted">
                   {certifications.map((cert, idx) => (
                     <li key={idx} className="flex gap-2">
-                      <span className="text-brand-primary select-none">✓</span>
+                      <span className="text-brand-blue-text select-none">✓</span>
                       <span>{cert}</span>
                     </li>
                   ))}
@@ -203,12 +203,12 @@ export default function ResumeClientContent() {
 
             {/* Awards */}
             <div>
-              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-primary mb-4">Awards &amp; Recognition</h3>
+              <h3 className="text-sm font-bold uppercase tracking-wider text-brand-navy mb-4">Awards &amp; Recognition</h3>
               <Card hoverable={false} className="p-4 border-brand-border/60">
                 <ul className="space-y-2.5 text-xs text-brand-muted">
                   {awards.map((award, idx) => (
                     <li key={idx} className="flex gap-2">
-                      <span className="text-brand-primary select-none">★</span>
+                      <span className="text-brand-primary-text select-none">★</span>
                       <span>{award}</span>
                     </li>
                   ))}

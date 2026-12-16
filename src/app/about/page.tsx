@@ -95,19 +95,19 @@ export default function About() {
               <h3 className="text-base font-bold text-brand-text">Professional Attributes</h3>
               <ul className="space-y-3 text-xs text-brand-muted">
                 <li className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-brand-primary" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
                   <span>SLA Zero-Downtime Design</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-brand-primary" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
                   <span>Payment Sockets &amp; ISO 8583</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-brand-primary" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
                   <span>Agile Scrum Team Leadership</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-brand-primary" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
                   <span>Regulatory Compliance Auditing</span>
                 </li>
               </ul>
@@ -131,11 +131,11 @@ export default function About() {
                 
                 <div className="flex flex-col gap-2">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-mono text-brand-primary">{exp.period}</span>
+                    <span className="text-xs font-mono text-brand-blue-text">{exp.period}</span>
                     <span className="text-xs text-brand-muted">{exp.location}</span>
                   </div>
                   <h3 className="text-lg font-bold text-brand-text">{exp.company}</h3>
-                  <p className="text-sm font-semibold text-brand-primary/80">{exp.role}</p>
+                  <p className="text-sm font-semibold text-brand-navy">{exp.role}</p>
                   <p className="text-xs text-brand-muted max-w-3xl mt-1 leading-relaxed">
                     {exp.description}
                   </p>

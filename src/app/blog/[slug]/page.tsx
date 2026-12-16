@@ -1,8 +1,8 @@
 import React from "react";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import Container from "@/components/Container";
-import Badge from "@/components/Badge";
-import Button from "@/components/Button";
+import ReadingProgressBar from "@/components/ReadingProgressBar";
 import { getAllPosts, getPostBySlug } from "@/lib/markdown";
 
 interface BlogPostPageProps {
@@ -31,47 +31,55 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   return (
-    <div className="flex-1 py-12 md:py-20 bg-brand-bg">
-      <Container className="max-w-3xl">
-        {/* Navigation */}
-        <div className="mb-8">
-          <Button href="/blog" variant="ghost" size="sm" className="p-0 h-auto hover:bg-transparent">
-            &larr; Back to Articles
-          </Button>
-        </div>
+    <div className="flex-1 bg-[#F7F5F0] py-10 md:py-16 text-[#2D3139]">
+      <ReadingProgressBar />
 
-        {/* Article Header */}
-        <article className="space-y-8">
-          <header className="space-y-4 border-b border-brand-border/60 pb-8">
-            <div className="flex flex-wrap items-center gap-3 text-xs text-brand-muted">
-              <Badge variant="primary">{post.category}</Badge>
-              <span>•</span>
+      <Container className="max-w-4xl">
+        <article className="mx-auto max-w-[72ch] rounded-2xl border border-[#E7E2D8] bg-[#FFFDF9] px-6 py-8 shadow-sm sm:px-10 sm:py-12">
+          {/* Navigation */}
+          <div className="mb-6">
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F766E] transition-colors hover:text-[#115E59]"
+            >
+              &larr; Back to Articles
+            </Link>
+          </div>
+
+          {/* Article Header */}
+          <header className="space-y-4 border-b border-[#E7E2D8] pb-8">
+            <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#646873]">
+              <span className="inline-flex items-center rounded-full border border-[#0F766E]/25 bg-[#0F766E]/10 px-2.5 py-0.5 font-medium text-[#0F766E]">
+                {post.category}
+              </span>
+              <span>&bull;</span>
               <time dateTime={post.date}>{post.date}</time>
-              <span>•</span>
+              <span>&bull;</span>
               <span>{post.readTime}</span>
             </div>
-            
-            <h1 className="text-3xl font-extrabold tracking-tight text-brand-text sm:text-4xl md:text-5xl">
+
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#1E232A] sm:text-4xl leading-tight">
               {post.title}
             </h1>
-            
-            <p className="text-base text-brand-muted leading-relaxed">
-              {post.description}
-            </p>
-            
-            <div className="flex flex-wrap gap-1.5 pt-2">
+
+            <p className="text-base leading-relaxed text-[#5C606A]">{post.description}</p>
+
+            <div className="flex flex-wrap gap-1.5 pt-1">
               {post.tags.map((tag) => (
-                <Badge key={tag} variant="outline">
+                <span
+                  key={tag}
+                  className="rounded-full border border-[#E7E2D8] bg-[#F7F5F0] px-2.5 py-0.5 text-xs text-[#5C606A]"
+                >
                   {tag}
-                </Badge>
+                </span>
               ))}
             </div>
           </header>
 
           {/* Render Markdown Content HTML */}
-          <div 
-            className="markdown-content text-brand-text/95 leading-relaxed text-sm space-y-6"
-            dangerouslySetInnerHTML={{ __html: post.contentHtml }} 
+          <div
+            className="markdown-content mt-8 text-[16px] sm:text-[17px] leading-[1.75] text-[#2D3139]"
+            dangerouslySetInnerHTML={{ __html: post.contentHtml }}
           />
         </article>
       </Container>

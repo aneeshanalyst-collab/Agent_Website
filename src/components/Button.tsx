@@ -29,17 +29,17 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const baseStyles =
-    "inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 focus:ring-offset-brand-bg disabled:opacity-50 disabled:pointer-events-none cursor-pointer";
+    "inline-flex items-center justify-center font-medium rounded-md transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 focus:ring-offset-brand-bg disabled:opacity-50 disabled:pointer-events-none cursor-pointer";
 
   const variants = {
     primary:
-      "bg-brand-primary text-brand-bg hover:bg-brand-primary-hover font-semibold glow-primary glow-primary-hover",
+      "bg-[#EA580C] text-white hover:bg-[#C2410C] font-semibold shadow-sm hover:shadow",
     secondary:
-      "bg-brand-surface text-brand-text border border-brand-border hover:bg-brand-border/40",
+      "border border-slate-300 bg-white text-slate-800 hover:bg-slate-50",
     outline:
-      "bg-transparent text-brand-primary border border-brand-primary/40 hover:border-brand-primary hover:bg-brand-primary/10",
+      "bg-transparent text-slate-800 border border-slate-300 hover:border-slate-400 hover:bg-slate-50",
     ghost:
-      "bg-transparent text-brand-text hover:bg-brand-surface hover:text-brand-text",
+      "bg-transparent text-slate-700 hover:bg-slate-100 hover:text-[#EA580C]",
   };
 
   const sizes = {

@@ -5,13 +5,13 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-brand-border bg-brand-bg/50 py-8 md:py-12">
+    <footer className="border-t border-slate-200 bg-white text-[#475569] py-8 md:py-12">
       <Container className="flex flex-col items-center justify-between gap-6 sm:flex-row">
         <div className="flex flex-col items-center gap-2 sm:items-start">
-          <p className="text-sm text-brand-muted text-center sm:text-left">
+          <p className="text-sm font-medium text-[#0F172A] text-center sm:text-left">
             &copy; {currentYear} Aneesh K. All rights reserved.
           </p>
-          <p className="text-xs text-brand-muted/70 text-center sm:text-left">
+          <p className="text-xs text-[#475569] text-center sm:text-left">
             Built with Next.js, TypeScript &amp; Tailwind CSS.
           </p>
         </div>
@@ -22,7 +22,7 @@ export default function Footer() {
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg p-2 text-brand-muted hover:bg-brand-surface hover:text-brand-primary transition-all duration-200"
+            className="rounded-md p-2 text-[#475569] hover:bg-slate-100 hover:text-[#EA580C] transition-all duration-200"
             aria-label="GitHub"
           >
             <svg
@@ -43,7 +43,7 @@ export default function Footer() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg p-2 text-brand-muted hover:bg-brand-surface hover:text-brand-primary transition-all duration-200"
+            className="rounded-md p-2 text-[#475569] hover:bg-slate-100 hover:text-[#EA580C] transition-all duration-200"
             aria-label="LinkedIn"
           >
             <svg
@@ -62,7 +62,7 @@ export default function Footer() {
 
           <a
             href="mailto:aneesh.analyst@gmail.com"
-            className="rounded-lg p-2 text-brand-muted hover:bg-brand-surface hover:text-brand-primary transition-all duration-200"
+            className="rounded-md p-2 text-[#475569] hover:bg-slate-100 hover:text-[#EA580C] transition-all duration-200"
             aria-label="Email"
           >
             <svg

@@ -9,9 +9,9 @@ interface CardProps {
 export function Card({ children, className = "", hoverable = true }: CardProps) {
   return (
     <div
-      className={`rounded-xl border border-brand-border bg-brand-surface p-6 transition-all duration-300 ${
+      className={`rounded-xl border border-brand-border bg-brand-surface p-6 transition-all duration-250 ${
         hoverable
-          ? "hover:border-brand-primary/40 hover:shadow-lg hover:shadow-brand-primary/5 hover:translate-y-[-2px]"
+          ? "hover:border-brand-blue/50 hover:shadow-md hover:shadow-brand-navy/5 hover:translate-y-[-2px]"
           : ""
       } ${className}`}
     >

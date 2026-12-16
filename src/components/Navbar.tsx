@@ -25,15 +25,15 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-brand-border bg-brand-bg/80 backdrop-blur-md">
+    <nav className="sticky top-0 z-50 border-t-4 border-t-[#EA580C] border-b border-slate-200 bg-white/95 backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between">
         {/* Logo */}
         <Link
           href="/"
-          className="flex items-center gap-1.5 text-base font-bold tracking-tight text-brand-text cursor-pointer"
+          className="flex items-center gap-1.5 text-base font-bold tracking-tight text-[#0F172A] cursor-pointer"
         >
           <span>Aneesh</span>
-          <span className="text-brand-primary">K.</span>
+          <span className="text-[#EA580C]">K.</span>
         </Link>
 
         {/* Desktop Menu */}
@@ -42,8 +42,10 @@ export default function Navbar() {
             <Link
               key={item.name}
               href={item.href}
-              className={`text-sm font-medium transition-colors duration-200 hover:text-brand-primary cursor-pointer ${
-                isActive(item.href) ? "text-brand-primary" : "text-brand-muted"
+              className={`text-sm font-medium transition-colors duration-200 hover:text-[#EA580C] cursor-pointer ${
+                isActive(item.href)
+                  ? "text-[#0F172A] font-semibold border-b-2 border-[#EA580C] pb-0.5"
+                  : "text-[#475569]"
               }`}
             >
               {item.name}
@@ -79,15 +81,17 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="border-b border-brand-border bg-brand-bg/95 md:hidden">
+        <div className="border-b border-slate-200 bg-white md:hidden">
           <Container className="flex flex-col gap-4 py-4">
             {navItems.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className={`text-sm font-medium transition-colors duration-200 hover:text-brand-primary cursor-pointer ${
-                  isActive(item.href) ? "text-brand-primary" : "text-brand-muted"
+                className={`text-sm font-medium transition-colors duration-200 hover:text-[#EA580C] cursor-pointer ${
+                  isActive(item.href)
+                    ? "text-[#0F172A] font-semibold"
+                    : "text-[#475569]"
                 }`}
               >
                 {item.name}
