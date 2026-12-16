@@ -81,6 +81,35 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             className="markdown-content mt-8 text-[16px] sm:text-[17px] leading-[1.75] text-[#2D3139]"
             dangerouslySetInnerHTML={{ __html: post.contentHtml }}
           />
+
+          {/* Editorial Author Sign-Off */}
+          <footer className="mt-12 rounded-xl border border-[#E7E2D8] bg-[#F7F5F0] p-5 sm:p-6">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="space-y-1">
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0F766E]">
+                  Written by Aneesh K
+                </p>
+                <p className="text-sm text-[#5C606A]">
+                  Authorization/Payment Expert &bull; Agentic AI Specialist &bull; Modernisation
+                  Consultant
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-3 shrink-0">
+                <Link
+                  href="/blog"
+                  className="rounded-lg border border-[#D8D1C5] bg-[#FFFDF9] px-3.5 py-2 text-xs font-semibold text-[#1E232A] transition-colors hover:border-[#0F766E]/50 hover:text-[#0F766E]"
+                >
+                  All Articles
+                </Link>
+                <Link
+                  href="/contact"
+                  className="rounded-lg bg-[#0F766E] px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#115E59]"
+                >
+                  Get In Touch
+                </Link>
+              </div>
+            </div>
+          </footer>
         </article>
       </Container>
     </div>

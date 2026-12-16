@@ -5,6 +5,13 @@ import { marked } from "marked";
 
 const postsDirectory = path.join(process.cwd(), "content/blog");
 
+function normalizeDate(value: unknown): string {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    return value.toISOString().slice(0, 10);
+  }
+  return typeof value === "string" ? value : "";
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -35,7 +42,7 @@ export function getAllPosts(): Omit<BlogPost, "contentHtml">[] {
       return {
         slug,
         title: data.title || "Untitled",
-        date: data.date || "",
+        date: normalizeDate(data.date),
         description: data.description || "",
         category: data.category || "FinTech",
         readTime: data.readTime || "5 min read",
@@ -68,7 +75,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     return {
       slug,
       title: data.title || "Untitled",
-      date: data.date || "",
+      date: normalizeDate(data.date),
       description: data.description || "",
       category: data.category || "FinTech",
       readTime: data.readTime || "5 min read",

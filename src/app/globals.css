@@ -146,6 +146,23 @@ body {
 .markdown-content li {
   margin-bottom: 0.55rem;
 }
+.markdown-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.75rem auto 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #E7E2D8;
+  box-shadow: 0 6px 20px rgba(30, 35, 42, 0.07);
+}
+.markdown-content p:has(> img) + p:has(> em:only-child) {
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #646873;
+  margin-top: 0;
+  margin-bottom: 1.75rem;
+}
 .markdown-content pre {
   background-color: #242936;
   border: 1px solid #353C4B;
